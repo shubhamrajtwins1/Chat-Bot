@@ -1,0 +1,3 @@
+Terminal 1 : ollama serve
+Terminal 2 : uvicorn api:app --reload
+Terminal 3 : cd frontend python3 -m http.server 5500
